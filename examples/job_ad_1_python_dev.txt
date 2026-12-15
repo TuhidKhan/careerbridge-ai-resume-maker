@@ -1,0 +1,18 @@
+Job Title: Backend Python Developer
+Company: FinFlow Technologies
+Location: Remote / Hybrid
+
+About the Role:
+We are looking for a motivated Backend Python Developer to join our core platform team. You will design, build, and maintain scalable RESTful APIs that power our financial dashboard.
+
+Responsibilities:
+- Design and develop clean, well-tested REST APIs using FastAPI or Flask.
+- Write efficient SQL queries and manage PostgreSQL databases.
+- Containerize services using Docker and collaborate with the team via Git.
+- Write unit tests and troubleshoot backend performance issues.
+
+Requirements:
+- 1+ years of experience with Python backend development.
+- Hands-on experience with FastAPI or Flask and relational databases (PostgreSQL).
+- Familiarity with Docker, Git, and API documentation.
+- Strong problem-solving and communication skills.

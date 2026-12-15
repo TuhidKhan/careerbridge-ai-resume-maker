@@ -1,0 +1,40 @@
+{
+  "full_name": "Sara Ahmed",
+  "email": "sara.ahmed@example.com",
+  "phone": "+92 300 1234567",
+  "location": "Lahore, Pakistan",
+  "linkedin": "linkedin.com/in/sara-ahmed-dev",
+  "education": [
+    {
+      "degree": "B.S. in Computer Science",
+      "institution": "FAST NUCES",
+      "year": "2024"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Junior Software Developer",
+      "company": "PixelCraft Solutions",
+      "duration": "Jan 2024 - Present",
+      "details": "Built backend endpoints using Python and Flask. Connected apps to PostgreSQL databases. Wrote unit tests and helped deploy updates using Git and Docker."
+    },
+    {
+      "role": "Software Engineering Intern",
+      "company": "CloudNine Tech",
+      "duration": "Jun 2023 - Aug 2023",
+      "details": "Fixed bugs in Python automation scripts, cleaned CSV datasets using Pandas, and documented internal APIs."
+    }
+  ],
+  "skills": [
+    "Python",
+    "Flask",
+    "FastAPI",
+    "PostgreSQL",
+    "SQL",
+    "Git",
+    "Docker",
+    "REST APIs",
+    "Pandas",
+    "HTML/CSS"
+  ]
+}

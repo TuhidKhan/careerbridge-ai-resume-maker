@@ -1,0 +1,18 @@
+Job Title: Junior Data Analyst
+Company: ShopPulse E-Commerce
+Location: Karachi / Remote
+
+About the Role:
+ShopPulse is seeking a detail-oriented Junior Data Analyst to turn raw e-commerce sales data into actionable business insights.
+
+Responsibilities:
+- Clean, transform, and analyze large CSV and database datasets using Python (Pandas) and SQL.
+- Build weekly sales and customer retention reports for leadership.
+- Identify trends, anomalies, and opportunities to improve conversion rates.
+- Collaborate with product and engineering teams to track key metrics.
+
+Requirements:
+- Bachelor's degree in Computer Science, Data Science, or related field.
+- Strong proficiency in SQL and Python (Pandas) for data cleaning and analysis.
+- Ability to explain technical findings clearly to non-technical stakeholders.
+- Bonus: Experience with APIs or automated reporting scripts.
